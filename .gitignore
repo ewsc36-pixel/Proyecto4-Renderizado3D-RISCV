@@ -1,0 +1,9 @@
+/build/
+/sdkconfig.old
+/cubo_prueba.pbm
+*.o
+*.obj
+*.elf
+*.map
+__pycache__/
+.DS_Store
