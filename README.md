@@ -137,7 +137,17 @@ El ZIP original incluía un registro de compilación exitosa para ESP32-S3. Se c
 
 ### Evidencia física
 
-Pendiente: incorporar fotos del montaje, fotos del cubo en pantalla y un video que demuestre la rotación. Consultar [evidencias/README.md](evidencias/README.md).
+
+#### Video de funcionamiento
+
+En el siguiente video se muestra el funcionamiento
+del cubo tridimensional en rotación, utilizando la
+ESP32-S3, el coprocesador ULP RISC-V y la pantalla
+OLED SSD1306.
+
+
+https://github.com/user-attachments/assets/d136363f-7358-407b-a1be-6b19e318078f
+
 
 ## 8. Referencia académica
 
