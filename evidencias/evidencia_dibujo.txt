@@ -1,0 +1,2 @@
+cubo_prueba.pbm creado; bytes no vacios=150
+PRUEBA HOST SUPERADA

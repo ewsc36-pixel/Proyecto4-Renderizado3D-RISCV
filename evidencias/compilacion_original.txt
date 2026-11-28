@@ -1,0 +1,16 @@
+Extracto del registro original de compilación (no es una nueva ejecución).
+[1034/1042] Building C object esp-idf/usb/CMakeFiles/__idf_usb.dir/hcd_dwc.c.obj
+[1035/1042] Linking C static library esp-idf/usb/libusb.a
+[1036/1042] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/manager.c.obj
+[1037/1042] Linking C static library esp-idf/wifi_provisioning/libwifi_provisioning.a
+[1038/1042] Generating ld/sections.ld
+[1039/1042] Building C object CMakeFiles/proyecto4_pantalla.elf.dir/project_elf_src_esp32s3.c.obj
+[1040/1042] Linking CXX executable proyecto4_pantalla.elf
+[1041/1042] Generating binary image from built executable
+esptool.py v4.13.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated ~/proyecto4_cubo_ulp/build/proyecto4_pantalla.bin
+[1042/1042] cd ~/proyecto4_cubo_ulp/build/esp-idf/esptool_py && ~/.espressif/python_env/idf5.3_py3.12_env/bin/python ~/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app ~/proyecto4_cubo_ulp/build/partition_table/partition-table.bin ~/proyecto4_cubo_ulp/build/proyecto4_pantalla.bin
+proyecto4_pantalla.bin binary size 0x324a0 bytes. Smallest app partition is 0x100000 bytes. 0xcdb60 bytes (80%) free.
