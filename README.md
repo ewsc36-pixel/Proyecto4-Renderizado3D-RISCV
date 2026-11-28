@@ -5,8 +5,8 @@ EL 3310 Diseño de Sistemas Digitales · II semestre 2026
 Profesor: Kaleb Alfaro Badilla, M.Sc.
 
 **Integrantes:**
-- [Nombre y carné del integrante 1]
-- [Nombre y carné del integrante 2]
+- [Ennos Saldaña Caseres 2023218432]
+- [Cristhian Navas Salinas ]
 
 ## 1. Descripción
 
