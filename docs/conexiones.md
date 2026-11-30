@@ -1,16 +1,14 @@
 # Esquema de conexiones con la pantalla
 
-Pendiente de completar con el esquema real del montaje.
+Esquema físico del montaje entre el ESP32-S3 y la pantalla OLED mediante bus I2C:
 
-<!-- Al agregar esquema_conexiones.png en esta carpeta, activar la siguiente línea:
-![Esquema de conexiones](esquema_conexiones.png)
--->
+![Esquema de conexiones](esquema_conexiones.jpeg)
 
 | Terminal de pantalla | Terminal ESP32-S3 verificado |
 |---|---|
-| Alimentación | Pendiente |
-| GND | Pendiente |
-| SDA | Pendiente |
-| SCL | Pendiente |
+| Alimentación (VCC) | 3V3 (3.3 V) |
+| GND | GND |
+| SDA | GPIO8 |
+| SCL | GPIO9 |
 
-Modelo de pantalla y tensión: pendientes de confirmación física. El código actual configura SSD1306, GPIO8 (SDA), GPIO9 (SCL) y dirección 0x3C; son parámetros del software, no un esquema de cableado validado.
+**Modelo y configuración validados:** Pantalla OLED SSD1306 (128×64) comunicada por I2C en la dirección `0x3C`, alimentada a 3.3 V con `GPIO8` (SDA) y `GPIO9` (SCL).
